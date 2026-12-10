@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtendeJá — Serviços de confiança, mais perto de você</title>
+  <meta name="description" content="Encontre profissionais qualificados, converse pelo chat, solicite serviços e acompanhe pedidos em um só lugar. Marketplace de serviços para clientes e prestadores.">
+  <meta name="theme-color" content="#075092">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar" aria-label="Navegação principal">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand">
+        <img src="atende-ja-launcher-icon.png" alt="AtendeJá" class="nav-logo-img">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">ATENDEJÁ</span>
+          <span class="nav-brand-tagline">TECNOLOGIA E SERVIÇOS</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#categories">Categorias</a></li>
+        <li><a href="#features">Funcionalidades</a></li>
+        <li><a href="#how-it-works">Como Funciona</a></li>
+        <li><a href="#for-professionals">Para Profissionais</a></li>
+        <li><a href="#screens">Telas do App</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li>
+          <a href="atendeja.apk" download="AtendeJa.apk" class="nav-cta">
+            <span class="material-icons-round">android</span>
+            Baixar APK
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <header class="hero" id="hero">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-content" data-animate="fade-up">
+        <div class="hero-badge">
+          <span class="material-icons-round">verified</span>
+          <span>Marketplace de Serviços Locais</span>
+        </div>
+        <h1>Serviços de confiança,<br><span class="gradient-text">mais perto de você.</span></h1>
+        <p class="hero-description">
+          Encontre profissionais qualificados na sua região, converse em tempo real,
+          solicite atendimentos e acompanhe cada etapa do pedido em um único aplicativo.
+        </p>
+        <div class="hero-actions">
+          <a href="atendeja.apk" download="AtendeJa.apk" class="btn btn-white btn-lg">
+            <span class="material-icons-round">android</span>
+            Baixar APK para Android
+          </a>
+          <a href="#how-it-works" class="btn btn-glass btn-lg">
+            <span class="material-icons-round">play_circle</span>
+            Como Funciona
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="7">7</span>
+            <span class="stat-label">Categorias de serviço</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Disponibilidade</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number" data-icon="true">
+              <span class="material-icons-round">shield</span>
+            </span>
+            <span class="stat-label">100% Seguro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-animate="fade-left">
+        <div class="phone-mockup-wrap">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-mockup">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-header">
+                <img src="atende-ja-launcher-icon.png" alt="AtendeJá" class="mock-logo-img">
+                <span class="mock-title">ATENDEJÁ</span>
+              </div>
+              <img src="atende-ja-logo.png" alt="AtendeJá Logo" class="mock-hero-logo">
+              <div class="mock-tagline">Serviços de confiança, mais perto de você.</div>
+              <div class="mock-features">
+                <div class="mock-feature">
+                  <div class="mock-feat-icon" style="background:#E4F0FF;color:#075092">
+                    <span class="material-icons-round">location_on</span>
+                  </div>
+                  <div>
+                    <strong>Radar de profissionais</strong>
+                    <p>Encontre quem está perto</p>
+                  </div>
+                </div>
+                <div class="mock-feature">
+                  <div class="mock-feat-icon" style="background:#E8F6EF;color:#20A66A">
+                    <span class="material-icons-round">chat</span>
+                  </div>
+                  <div>
+                    <strong>Conversa integrada</strong>
+                    <p>Combine tudo pelo chat</p>
+                  </div>
+                </div>
+                <div class="mock-feature">
+                  <div class="mock-feat-icon" style="background:#FFF0E5;color:#C65300">
+                    <span class="material-icons-round">star</span>
+                  </div>
+                  <div>
+                    <strong>Avaliações reais</strong>
+                    <p>Leia e deixe avaliações</p>
+                  </div>
+                </div>
+                <div class="mock-feature">
+                  <div class="mock-feat-icon" style="background:#F1EBFF;color:#7556C8">
+                    <span class="material-icons-round">assignment_turned_in</span>
+                  </div>
+                  <div>
+                    <strong>Pedidos em tempo real</strong>
+                    <p>Acompanhe cada etapa</p>
+                  </div>
+                </div>
+              </div>
+              <a href="atendeja.apk" download="AtendeJa.apk" class="mock-btn">
+                BAIXAR APK (ANDROID)
+                <span class="material-icons-round">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path d="M0,40 C360,100 1080,0 1440,60 L1440,100 L0,100 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ═══════════════ TRUST BAR ═══════════════ -->
+  <section class="trust-bar" aria-label="Destaques da plataforma">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <span class="material-icons-round">verified_user</span>
+        <span>Autenticação Google &amp; 2FA</span>
+      </div>
+      <div class="trust-item">
+        <span class="material-icons-round">near_me</span>
+        <span>Geolocalização em tempo real</span>
+      </div>
+      <div class="trust-item">
+        <span class="material-icons-round">forum</span>
+        <span>Chat direto com o prestador</span>
+      </div>
+      <div class="trust-item">
+        <span class="material-icons-round">payments</span>
+        <span>Gratuito para começar</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CATEGORIES ═══════════════ -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-badge">Categorias</span>
+        <h2>Profissionais para <span class="gradient-text">toda necessidade</span></h2>
+        <p>Encontre o serviço certo em segundos. São diversas especialidades disponíveis no AtendeJá.</p>
+      </div>
+      <div class="category-grid" data-animate="fade-up" data-delay="150">
+        <div class="category-card">
+          <div class="cat-icon" style="background:#FFF5DF;color:#D99B16">
+            <span class="material-icons-round">bolt</span>
+          </div>
+          <h3>Elétrica</h3>
+          <p>Instalações, reparos e manutenção elétrica</p>
+        </div>
+        <div class="category-card">
+          <div class="cat-icon" style="background:#E4F0FF;color:#075092">
+            <span class="material-icons-round">plumbing</span>
+          </div>
+          <h3>Encanador</h3>
+          <p>Consertos hidráulicos e instalações</p>
+        </div>
+        <div class="category-card">
+          <div class="cat-icon" style="background:#E8F6EF;color:#20A66A">
+            <span class="material-icons-round">cleaning_services</span>
+          </div>
+          <h3>Diarista</h3>
+          <p>Limpeza residencial e comercial</p>
+        </div>
+        <div class="category-card">
+          <div class="cat-icon" style="background:#FFF0E5;color:#C65300">
+            <span class="material-icons-round">format_paint</span>
+          </div>
+          <h3>Pintura</h3>
+          <p>Pintura interna, externa e acabamentos</p>
+        </div>
+        <div class="category-card">
+          <div class="cat-icon" style="background:#F1EBFF;color:#7556C8">
+            <span class="material-icons-round">handyman</span>
+          </div>
+          <h3>Montador</h3>
+          <p>Montagem de móveis e estruturas</p>
+        </div>
+        <div class="category-card">
+          <div class="cat-icon" style="background:#E3F5F3;color:#168C8C">
+            <span class="material-icons-round">local_shipping</span>
+          </div>
+          <h3>Fretes</h3>
+          <p>Transporte e mudanças</p>
+        </div>
+        <div class="category-card cat-other">
+          <div class="cat-icon" style="background:#FDECEC;color:#E65353">
+            <span class="material-icons-round">more_horiz</span>
+          </div>
+          <h3>Outros</h3>
+          <p>Serviços diversos e especializados</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FEATURES ═══════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-badge">Funcionalidades</span>
+        <h2>Tudo que você precisa <span class="gradient-text">em um só app</span></h2>
+        <p>O AtendeJá foi pensado para facilitar a conexão entre clientes e profissionais, com recursos completos para ambos.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-animate="fade-up" data-delay="0">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#E4F0FF,#C8DFFF)">
+            <span class="material-icons-round" style="color:#075092">radar</span>
+          </div>
+          <h3>Radar de Profissionais</h3>
+          <p>Encontre profissionais próximos usando a sua localização. Visualize no mapa quem está disponível na sua região com ponto de atendimento cadastrado.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="80">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#E8F6EF,#C2EDDA)">
+            <span class="material-icons-round" style="color:#20A66A">forum</span>
+          </div>
+          <h3>Chat Integrado</h3>
+          <p>Tire dúvidas e combine detalhes do serviço diretamente pelo chat. Envie fotos do problema e alinhe valores sem sair do aplicativo.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="160">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#FFF0E5,#FFD9B5)">
+            <span class="material-icons-round" style="color:#C65300">star_rate</span>
+          </div>
+          <h3>Avaliações Reais</h3>
+          <p>Consulte avaliações de outros clientes antes de contratar. Após o serviço, avalie o profissional para fortalecer a comunidade.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="240">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#F1EBFF,#D9CCFF)">
+            <span class="material-icons-round" style="color:#7556C8">assignment</span>
+          </div>
+          <h3>Pedidos Acompanhados</h3>
+          <p>Acompanhe o status do pedido em tempo real: pendente, aceito, em andamento e concluído. Histórico completo de atendimentos.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="320">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#FFF5DF,#FFE8A8)">
+            <span class="material-icons-round" style="color:#D99B16">notifications_active</span>
+          </div>
+          <h3>Notificações Push</h3>
+          <p>Receba alertas instantâneos sobre novos pedidos, mensagens do chat e atualizações de status para não perder nenhuma oportunidade.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="400">
+          <div class="feature-icon" style="background:linear-gradient(135deg,#E3F5F3,#B5E8E0)">
+            <span class="material-icons-round" style="color:#168C8C">security</span>
+          </div>
+          <h3>Segurança Completa</h3>
+          <p>Login com Google, verificação em dois fatores (2FA), gerenciamento de sessões e criptografia de senhas. Seus dados sempre protegidos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-badge">Passo a Passo</span>
+        <h2>Como funciona o <span class="gradient-text">AtendeJá</span></h2>
+        <p>Em poucos passos, você encontra o profissional ideal e solicita o serviço com praticidade.</p>
+      </div>
+      <div class="steps-timeline">
+        <div class="step" data-animate="fade-right" data-delay="0">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <span class="material-icons-round">person_add</span>
+            </div>
+            <h3>Crie sua conta</h3>
+            <p>Cadastre-se como <strong>cliente</strong> ou <strong>profissional</strong>. Rápido e seguro — você também pode entrar com Google ou explorar como visitante.</p>
+          </div>
+        </div>
+        <div class="step" data-animate="fade-left" data-delay="120">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <span class="material-icons-round">search</span>
+            </div>
+            <h3>Encontre profissionais</h3>
+            <p>Use o <strong>Radar</strong> para ver quem está por perto no mapa, filtre por categoria e confira avaliações de outros clientes.</p>
+          </div>
+        </div>
+        <div class="step" data-animate="fade-right" data-delay="240">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <span class="material-icons-round">chat_bubble</span>
+            </div>
+            <h3>Converse e solicite</h3>
+            <p>Tire dúvidas pelo <strong>chat</strong>, combine o serviço e faça o pedido informando o endereço do atendimento.</p>
+          </div>
+        </div>
+        <div class="step" data-animate="fade-left" data-delay="360">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <span class="material-icons-round">thumb_up</span>
+            </div>
+            <h3>Acompanhe e avalie</h3>
+            <p>Siga o status do pedido em tempo real. Após a conclusão, <strong>avalie</strong> o profissional para ajudar outros usuários.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOR PROFESSIONALS ═══════════════ -->
+  <section class="for-professionals" id="for-professionals">
+    <div class="container">
+      <div class="pro-grid">
+        <div class="pro-content" data-animate="fade-right">
+          <span class="section-badge">Para Profissionais</span>
+          <h2>Conquiste mais clientes com o <span class="gradient-text">AtendeJá</span></h2>
+          <p class="pro-description">
+            O AtendeJá foi projetado para ajudar prestadores de serviço a crescerem.
+            Gerencie seus pedidos, construa sua reputação e atraia novos clientes na sua região.
+          </p>
+          <ul class="pro-benefits">
+            <li>
+              <span class="material-icons-round check">check_circle</span>
+              <div>
+                <strong>Gerencie seus pedidos</strong>
+                <p>Aceite, inicie e conclua atendimentos com um toque. Histórico completo de todos os serviços realizados.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons-round check">check_circle</span>
+              <div>
+                <strong>Portfólio visual</strong>
+                <p>Mostre fotos dos seus trabalhos anteriores para transmitir confiança e atrair mais clientes.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons-round check">check_circle</span>
+              <div>
+                <strong>Disponibilidade online/offline</strong>
+                <p>Controle quando está disponível para novos atendimentos. Sua localização cadastrada aparece para clientes próximos.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons-round check">check_circle</span>
+              <div>
+                <strong>Rota até o cliente</strong>
+                <p>Após aceitar o pedido, abra a rota direto no Google Maps até o endereço informado pelo cliente.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pro-visual" data-animate="fade-left">
+          <div class="pro-phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen pro-screen">
+              <div class="mock-header pro-mock-header">
+                <span class="material-icons-round">build</span>
+                <span class="mock-title">Meus Serviços</span>
+              </div>
+              <button type="button" class="pro-toggle" id="proStatusToggle" aria-pressed="true" title="Clique para alternar disponibilidade">
+                <div class="pro-toggle-dot online"></div>
+                <span id="proStatusText">Disponível para novos pedidos</span>
+                <span class="material-icons-round pro-toggle-icon">toggle_on</span>
+              </button>
+              <div class="pro-order-card" id="proPendingCard">
+                <div class="pro-order-status pending" id="proPendingBadge">Pendente</div>
+                <strong>Reparo elétrico — João</strong>
+                <p>Revisão geral da fiação do banheiro</p>
+                <div class="pro-order-actions" id="proPendingActions">
+                  <button type="button" class="pro-btn accept" data-pro-action="accept">Aceitar</button>
+                  <button type="button" class="pro-btn decline" data-pro-action="decline">Recusar</button>
+                </div>
+              </div>
+              <div class="pro-order-card" id="proProgressCard">
+                <div class="pro-order-status progress" id="proProgressBadge">Em andamento</div>
+                <strong>Pintura — Maria</strong>
+                <p>Pintura da sala de estar, 2 demãos</p>
+                <div class="pro-order-actions" id="proProgressActions">
+                  <button type="button" class="pro-btn complete" data-pro-action="complete">Concluir</button>
+                </div>
+              </div>
+              <div class="pro-order-card">
+                <div class="pro-order-status done">Concluído</div>
+                <strong>Montagem — Ana</strong>
+                <p>Guarda-roupa 6 portas</p>
+                <div class="pro-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TECH ═══════════════ -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-badge">Tecnologia</span>
+        <h2>Construído com <span class="gradient-text">arquitetura moderna</span></h2>
+        <p>Stack robusta para oferecer uma experiência rápida, segura e confiável no Android e iOS.</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card" data-animate="fade-up" data-delay="0">
+          <div class="tech-icon-box" style="background:#E4F0FF;color:#075092">
+            <span class="material-icons-round">smartphone</span>
+          </div>
+          <h3>React Native + Expo</h3>
+          <p>Aplicativo nativo para Android e iOS com interface fluida, responsiva e desempenho consistente.</p>
+        </div>
+        <div class="tech-card" data-animate="fade-up" data-delay="80">
+          <div class="tech-icon-box" style="background:#E8F6EF;color:#20A66A">
+            <span class="material-icons-round">api</span>
+          </div>
+          <h3>Node.js + Express</h3>
+          <p>API REST rápida e escalável no backend com autenticação JWT e integração com Google OAuth.</p>
+        </div>
+        <div class="tech-card" data-animate="fade-up" data-delay="160">
+          <div class="tech-icon-box" style="background:#F1EBFF;color:#7556C8">
+            <span class="material-icons-round">storage</span>
+          </div>
+          <h3>PostgreSQL + Neon</h3>
+          <p>Banco de dados relacional robusto em nuvem serverless para alta disponibilidade dos dados.</p>
+        </div>
+        <div class="tech-card" data-animate="fade-up" data-delay="240">
+          <div class="tech-icon-box" style="background:#E3F5F3;color:#168C8C">
+            <span class="material-icons-round">map</span>
+          </div>
+          <h3>Mapas e Geolocalização</h3>
+          <p>Integração com Google Maps, Apple Maps e OpenStreetMap para localizar prestadores próximos.</p>
+        </div>
+        <div class="tech-card" data-animate="fade-up" data-delay="320">
+          <div class="tech-icon-box" style="background:#FFF5DF;color:#D99B16">
+            <span class="material-icons-round">notifications_active</span>
+          </div>
+          <h3>Push Notifications</h3>
+          <p>Alertas em tempo real via Expo Push Service para pedidos, mensagens e mudanças de status.</p>
+        </div>
+        <div class="tech-card" data-animate="fade-up" data-delay="400">
+          <div class="tech-icon-box" style="background:#FDECEC;color:#E65353">
+            <span class="material-icons-round">verified_user</span>
+          </div>
+          <h3>Segurança Avançada</h3>
+          <p>Autenticação em dois fatores (2FA), tokens JWT, hash de senhas e controle de dispositivos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ APP SCREENS ═══════════════ -->
+  <section class="screens" id="screens">
+    <div class="screens-bg-wrap">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-badge">Telas do App</span>
+          <h2>Conheça a <span class="gradient-text">experiência AtendeJá</span></h2>
+          <p>Navegue pelas principais telas do aplicativo e veja como tudo funciona na prática.</p>
+        </div>
+
+        <!-- Tab selector -->
+        <div class="screen-tabs" role="tablist" aria-label="Telas do aplicativo" data-animate="fade-up" data-delay="100">
+          <button type="button" class="screen-tab active" data-screen="0" role="tab" aria-selected="true">
+            <span class="material-icons-round">search</span> Buscar
+          </button>
+          <button type="button" class="screen-tab" data-screen="1" role="tab" aria-selected="false">
+            <span class="material-icons-round">radar</span> Radar
+          </button>
+          <button type="button" class="screen-tab" data-screen="2" role="tab" aria-selected="false">
+            <span class="material-icons-round">receipt_long</span> Pedidos
+          </button>
+          <button type="button" class="screen-tab" data-screen="3" role="tab" aria-selected="false">
+            <span class="material-icons-round">person</span> Perfil
+          </button>
+        </div>
+
+        <!-- Showcase -->
+        <div class="screens-showcase-new" data-animate="fade-up" data-delay="200">
+
+          <!-- Left: description -->
+          <div class="screen-desc-panel">
+            <div class="screen-desc active" data-desc="0">
+              <div class="sdesc-icon" style="background:#E4F0FF">
+                <span class="material-icons-round" style="color:#075092">search</span>
+              </div>
+              <h3>Buscar Profissionais</h3>
+              <p>Encontre o profissional ideal filtrando por categoria. Veja avaliações, nota média e distância antes de decidir. Clientes visitantes podem explorar sem cadastro.</p>
+              <ul class="sdesc-list">
+                <li><span class="material-icons-round">check</span> Filtro por categoria</li>
+                <li><span class="material-icons-round">check</span> Avaliações e notas</li>
+                <li><span class="material-icons-round">check</span> Lista de favoritos</li>
+              </ul>
+            </div>
+            <div class="screen-desc" data-desc="1">
+              <div class="sdesc-icon" style="background:#E3F5F3">
+                <span class="material-icons-round" style="color:#168C8C">radar</span>
+              </div>
+              <h3>Radar no Mapa</h3>
+              <p>Veja profissionais disponíveis no mapa em tempo real. O Radar usa a sua localização para calcular a distância e ordenar os mais próximos.</p>
+              <ul class="sdesc-list">
+                <li><span class="material-icons-round">check</span> Mapa interativo</li>
+                <li><span class="material-icons-round">check</span> Distância em tempo real</li>
+                <li><span class="material-icons-round">check</span> Status Online / Offline</li>
+              </ul>
+            </div>
+            <div class="screen-desc" data-desc="2">
+              <div class="sdesc-icon" style="background:#F1EBFF">
+                <span class="material-icons-round" style="color:#7556C8">receipt_long</span>
+              </div>
+              <h3>Meus Pedidos</h3>
+              <p>Acompanhe todos os seus atendimentos em um só lugar. Status em tempo real: pendente, aceito, em andamento e concluído, com histórico completo.</p>
+              <ul class="sdesc-list">
+                <li><span class="material-icons-round">check</span> Status em tempo real</li>
+                <li><span class="material-icons-round">check</span> Chat dedicado por pedido</li>
+                <li><span class="material-icons-round">check</span> Avaliação pós-serviço</li>
+              </ul>
+            </div>
+            <div class="screen-desc" data-desc="3">
+              <div class="sdesc-icon" style="background:#FFF5DF">
+                <span class="material-icons-round" style="color:#D99B16">person</span>
+              </div>
+              <h3>Perfil Completo</h3>
+              <p>Gerencie seus dados, foto, senha e dispositivos conectados. Para profissionais, o perfil inclui portfólio, disponibilidade e ponto de atendimento no mapa.</p>
+              <ul class="sdesc-list">
+                <li><span class="material-icons-round">check</span> Edição de dados</li>
+                <li><span class="material-icons-round">check</span> Troca de senha segura</li>
+                <li><span class="material-icons-round">check</span> Gerenciar dispositivos</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Center: phone -->
+          <div class="screen-phone-wrap">
+            <div class="screen-phone-glow" aria-hidden="true"></div>
+            <div class="big-phone">
+              <div class="big-phone-notch"></div>
+              <div class="big-phone-cam"></div>
+
+              <!-- Screen 0: Buscar -->
+              <div class="big-screen active" data-phone="0">
+                <div class="bs-statusbar">
+                  <span>09:41</span>
+                  <div class="bs-icons"><span class="material-icons-round">signal_cellular_alt</span><span class="material-icons-round">battery_full</span></div>
+                </div>
+                <div class="bs-topbar">
+                  <span class="bs-title">Buscar</span>
+                  <span class="material-icons-round bs-icon-btn">notifications_none</span>
+                </div>
+                <div class="bs-search">
+                  <span class="material-icons-round">search</span>
+                  <span>Buscar profissional...</span>
+                </div>
+                <div class="bs-cats">
+                  <span class="bs-cat active">Todos</span>
+                  <span class="bs-cat">Elétrica</span>
+                  <span class="bs-cat">Encanador</span>
+                  <span class="bs-cat">Diarista</span>
+                </div>
+                <div class="bs-pro-card">
+                  <div class="bs-pro-ava" style="background:#E4F0FF;color:#075092">JP</div>
+                  <div class="bs-pro-info">
+                    <strong>João Pereira</strong>
+                    <span>Elétrica • Centro</span>
+                    <div class="bs-pro-stars">★★★★★ <small>4.8 (32)</small></div>
+                  </div>
+                  <div class="bs-pro-badge available">Online</div>
+                </div>
+                <div class="bs-pro-card">
+                  <div class="bs-pro-ava" style="background:#E8F6EF;color:#20A66A">MR</div>
+                  <div class="bs-pro-info">
+                    <strong>Maria Ramos</strong>
+                    <span>Diarista • Asa Sul</span>
+                    <div class="bs-pro-stars">★★★★★ <small>4.9 (58)</small></div>
+                  </div>
+                  <div class="bs-pro-badge available">Online</div>
+                </div>
+                <div class="bs-pro-card">
+                  <div class="bs-pro-ava" style="background:#FFF5DF;color:#C65300">CS</div>
+                  <div class="bs-pro-info">
+                    <strong>Carlos Silva</strong>
+                    <span>Pintura • Lago Norte</span>
+                    <div class="bs-pro-stars">★★★★☆ <small>4.5 (20)</small></div>
+                  </div>
+                  <div class="bs-pro-badge offline">Offline</div>
+                </div>
+                <div class="bs-navbar">
+                  <button type="button" class="bs-nav-item active" data-screen-btn="0"><span class="material-icons-round">search</span><span>Buscar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="1"><span class="material-icons-round">radar</span><span>Radar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="2"><span class="material-icons-round">receipt_long</span><span>Pedidos</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="3"><span class="material-icons-round">person</span><span>Perfil</span></button>
+                </div>
+              </div>
+
+              <!-- Screen 1: Radar -->
+              <div class="big-screen" data-phone="1">
+                <div class="bs-statusbar">
+                  <span>09:41</span>
+                  <div class="bs-icons"><span class="material-icons-round">signal_cellular_alt</span><span class="material-icons-round">battery_full</span></div>
+                </div>
+                <div class="bs-topbar">
+                  <span class="bs-title">Radar</span>
+                  <span class="material-icons-round bs-icon-btn">tune</span>
+                </div>
+                <div class="bs-map-full">
+                  <div class="bs-map-grid"></div>
+                  <div class="bs-map-road h" style="top:40%"></div>
+                  <div class="bs-map-road h" style="top:65%"></div>
+                  <div class="bs-map-road v" style="left:35%"></div>
+                  <div class="bs-map-road v" style="left:60%"></div>
+                  <div class="bs-marker pro" style="top:22%;left:28%">
+                    <div class="bs-marker-dot" style="background:#075092"></div>
+                    <div class="bs-marker-label">JP</div>
+                  </div>
+                  <div class="bs-marker pro" style="top:55%;left:62%">
+                    <div class="bs-marker-dot" style="background:#20A66A"></div>
+                    <div class="bs-marker-label">MR</div>
+                  </div>
+                  <div class="bs-marker pro" style="top:70%;left:25%">
+                    <div class="bs-marker-dot" style="background:#C65300"></div>
+                    <div class="bs-marker-label">CS</div>
+                  </div>
+                  <div class="bs-marker you" style="top:42%;left:46%">
+                    <div class="bs-you-pulse"></div>
+                    <div class="bs-you-dot"></div>
+                  </div>
+                </div>
+                <div class="bs-radar-info">
+                  <span class="material-icons-round" style="color:#075092;font-size:16px">place</span>
+                  <span><strong>3 profissionais</strong> próximos de você</span>
+                </div>
+                <div class="bs-navbar">
+                  <button type="button" class="bs-nav-item" data-screen-btn="0"><span class="material-icons-round">search</span><span>Buscar</span></button>
+                  <button type="button" class="bs-nav-item active" data-screen-btn="1"><span class="material-icons-round">radar</span><span>Radar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="2"><span class="material-icons-round">receipt_long</span><span>Pedidos</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="3"><span class="material-icons-round">person</span><span>Perfil</span></button>
+                </div>
+              </div>
+
+              <!-- Screen 2: Pedidos -->
+              <div class="big-screen" data-phone="2">
+                <div class="bs-statusbar">
+                  <span>09:41</span>
+                  <div class="bs-icons"><span class="material-icons-round">signal_cellular_alt</span><span class="material-icons-round">battery_full</span></div>
+                </div>
+                <div class="bs-topbar">
+                  <span class="bs-title">Meus Pedidos</span>
+                  <span class="material-icons-round bs-icon-btn">filter_list</span>
+                </div>
+                <div class="bs-order-card">
+                  <div class="bs-order-top">
+                    <div class="bs-order-ava" style="background:#E4F0FF;color:#075092">JP</div>
+                    <div class="bs-order-meta">
+                      <strong>Reparo Elétrico</strong>
+                      <span>João Pereira</span>
+                    </div>
+                    <div class="bs-order-status pending-s">Pendente</div>
+                  </div>
+                  <div class="bs-order-note">Revisão da fiação do banheiro e troca de disjuntor.</div>
+                  <div class="bs-order-time"><span class="material-icons-round">schedule</span> Hoje, 10:30 • 2 mensagens</div>
+                </div>
+                <div class="bs-order-card">
+                  <div class="bs-order-top">
+                    <div class="bs-order-ava" style="background:#FFF0E5;color:#C65300">CS</div>
+                    <div class="bs-order-meta">
+                      <strong>Pintura Sala</strong>
+                      <span>Carlos Silva</span>
+                    </div>
+                    <div class="bs-order-status progress-s">Andamento</div>
+                  </div>
+                  <div class="bs-order-note">Pintura completa da sala de estar, 2 demãos branco gelo.</div>
+                  <div class="bs-order-time"><span class="material-icons-round">schedule</span> Hoje, 09:15</div>
+                </div>
+                <div class="bs-order-card done-card">
+                  <div class="bs-order-top">
+                    <div class="bs-order-ava" style="background:#E8F6EF;color:#20A66A">MR</div>
+                    <div class="bs-order-meta">
+                      <strong>Montagem Móvel</strong>
+                      <span>Maria Ramos</span>
+                    </div>
+                    <div class="bs-order-status done-s">Concluído</div>
+                  </div>
+                  <div class="bs-order-stars">★★★★★ Você avaliou este serviço</div>
+                </div>
+                <div class="bs-navbar">
+                  <button type="button" class="bs-nav-item" data-screen-btn="0"><span class="material-icons-round">search</span><span>Buscar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="1"><span class="material-icons-round">radar</span><span>Radar</span></button>
+                  <button type="button" class="bs-nav-item active" data-screen-btn="2"><span class="material-icons-round">receipt_long</span><span>Pedidos</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="3"><span class="material-icons-round">person</span><span>Perfil</span></button>
+                </div>
+              </div>
+
+              <!-- Screen 3: Perfil -->
+              <div class="big-screen" data-phone="3">
+                <div class="bs-statusbar">
+                  <span>09:41</span>
+                  <div class="bs-icons"><span class="material-icons-round">signal_cellular_alt</span><span class="material-icons-round">battery_full</span></div>
+                </div>
+                <div class="bs-profile-header">
+                  <div class="bs-profile-ava">GS</div>
+                  <strong>Gustavo Santos</strong>
+                  <span>Cliente • Brasília, DF</span>
+                </div>
+                <div class="bs-profile-section-title">Conta</div>
+                <div class="bs-menu-row">
+                  <div class="bs-menu-icon" style="background:#E4F0FF"><span class="material-icons-round" style="color:#075092">edit</span></div>
+                  <span>Editar perfil</span>
+                  <span class="material-icons-round bs-menu-arrow">chevron_right</span>
+                </div>
+                <div class="bs-menu-row">
+                  <div class="bs-menu-icon" style="background:#FDECEC"><span class="material-icons-round" style="color:#E65353">lock</span></div>
+                  <span>Trocar senha</span>
+                  <span class="material-icons-round bs-menu-arrow">chevron_right</span>
+                </div>
+                <div class="bs-profile-section-title">Segurança</div>
+                <div class="bs-menu-row">
+                  <div class="bs-menu-icon" style="background:#E3F5F3"><span class="material-icons-round" style="color:#168C8C">devices</span></div>
+                  <span>Dispositivos</span>
+                  <span class="material-icons-round bs-menu-arrow">chevron_right</span>
+                </div>
+                <div class="bs-menu-row">
+                  <div class="bs-menu-icon" style="background:#E8F6EF"><span class="material-icons-round" style="color:#20A66A">support_agent</span></div>
+                  <span>Suporte</span>
+                  <span class="material-icons-round bs-menu-arrow">chevron_right</span>
+                </div>
+                <div class="bs-menu-row">
+                  <div class="bs-menu-icon" style="background:#FFF5DF"><span class="material-icons-round" style="color:#D99B16">notifications</span></div>
+                  <span>Notificações</span>
+                  <div class="bs-toggle-on"></div>
+                </div>
+                <div class="bs-navbar">
+                  <button type="button" class="bs-nav-item" data-screen-btn="0"><span class="material-icons-round">search</span><span>Buscar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="1"><span class="material-icons-round">radar</span><span>Radar</span></button>
+                  <button type="button" class="bs-nav-item" data-screen-btn="2"><span class="material-icons-round">receipt_long</span><span>Pedidos</span></button>
+                  <button type="button" class="bs-nav-item active" data-screen-btn="3"><span class="material-icons-round">person</span><span>Perfil</span></button>
+                </div>
+              </div>
+
+            </div><!-- /big-phone -->
+          </div><!-- /screen-phone-wrap -->
+
+          <!-- Right: quick feature cards -->
+          <div class="screen-features-panel">
+            <button type="button" class="sfeat-card active" data-screen-btn="0">
+              <div class="sfeat-icon" style="background:#E4F0FF">
+                <span class="material-icons-round" style="color:#075092">search</span>
+              </div>
+              <div>
+                <strong>Buscar</strong>
+                <p>Profissionais por categoria</p>
+              </div>
+            </button>
+            <button type="button" class="sfeat-card" data-screen-btn="1">
+              <div class="sfeat-icon" style="background:#E3F5F3">
+                <span class="material-icons-round" style="color:#168C8C">radar</span>
+              </div>
+              <div>
+                <strong>Radar</strong>
+                <p>Profissionais no mapa</p>
+              </div>
+            </button>
+            <button type="button" class="sfeat-card" data-screen-btn="2">
+              <div class="sfeat-icon" style="background:#F1EBFF">
+                <span class="material-icons-round" style="color:#7556C8">receipt_long</span>
+              </div>
+              <div>
+                <strong>Pedidos</strong>
+                <p>Acompanhe atendimentos</p>
+              </div>
+            </button>
+            <button type="button" class="sfeat-card" data-screen-btn="3">
+              <div class="sfeat-icon" style="background:#FFF5DF">
+                <span class="material-icons-round" style="color:#D99B16">person</span>
+              </div>
+              <div>
+                <strong>Perfil</strong>
+                <p>Dados e segurança</p>
+              </div>
+            </button>
+            <button type="button" class="sfeat-card" data-screen-btn="2">
+              <div class="sfeat-icon" style="background:#E8F6EF">
+                <span class="material-icons-round" style="color:#20A66A">chat</span>
+              </div>
+              <div>
+                <strong>Chat</strong>
+                <p>Converse com o profissional</p>
+              </div>
+            </button>
+          </div>
+
+        </div><!-- /screens-showcase-new -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FAQ ═══════════════ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-badge">Dúvidas Frequentes</span>
+        <h2>Perguntas <span class="gradient-text">frequentes</span></h2>
+        <p>Tire suas dúvidas sobre como baixar, usar e prestar serviços pelo AtendeJá.</p>
+      </div>
+      <div class="faq-list" data-animate="fade-up" data-delay="120">
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>O aplicativo AtendeJá é gratuito?</span>
+            <span class="material-icons-round faq-chevron">expand_more</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim. O download e o uso do aplicativo são gratuitos tanto para clientes que buscam serviços quanto para profissionais que desejam divulgar seu trabalho e receber pedidos.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Como instalar o arquivo AtendeJa.apk no Android?</span>
+            <span class="material-icons-round faq-chevron">expand_more</span>
+          </button>
+          <div class="faq-answer">
+            <p>Após baixar o arquivo <strong>AtendeJa.apk</strong>, toque nele na barra de notificações ou na pasta Downloads. Se o Android solicitar permissão para instalar aplicativos de fontes desconhecidas pelo seu navegador, basta autorizar e concluir a instalação normalmente.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Posso explorar os profissionais antes de criar uma conta?</span>
+            <span class="material-icons-round faq-chevron">expand_more</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Você pode entrar como visitante para navegar pelas categorias, consultar perfis e ver avaliações. Para enviar mensagens no chat ou solicitar um serviço, basta criar sua conta ou entrar com o Google.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Como funciona para quem quer trabalhar como profissional?</span>
+            <span class="material-icons-round faq-chevron">expand_more</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ao se cadastrar como profissional, você escolhe sua categoria de atuação, define seu ponto de atendimento no mapa, adiciona fotos ao portfólio e controla quando está online para receber novos pedidos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA ═══════════════ -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-shapes" aria-hidden="true">
+      <div class="cta-shape cta-shape-1"></div>
+      <div class="cta-shape cta-shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content" data-animate="fade-up">
+        <h2>Pronto para encontrar o profissional ideal?</h2>
+        <p>Baixe o aplicativo AtendeJá agora mesmo e conecte-se com clientes e prestadores de serviço qualificados na sua região.</p>
+
+        <div class="apk-download-card">
+          <div class="apk-info-header">
+            <div class="apk-badge">
+              <span class="material-icons-round">verified</span> Versão Oficial Android
+            </div>
+            <div class="apk-meta-tag">105 MB • Formato .APK</div>
+          </div>
+
+          <div class="cta-actions">
+            <a href="atendeja.apk" download="AtendeJa.apk" class="btn btn-white btn-lg apk-btn">
+              <span class="material-icons-round" style="font-size:28px;color:#075092">android</span>
+              <div class="apk-btn-text">
+                <span class="apk-btn-title">BAIXAR APK AGORA</span>
+                <span class="apk-btn-sub">Download direto (AtendeJa.apk)</span>
+              </div>
+              <span class="material-icons-round" style="font-size:24px;margin-left:auto;color:#075092;">download</span>
+            </a>
+          </div>
+
+          <div class="apk-instructions">
+            <div class="apk-step">
+              <span class="step-badge">1</span>
+              <span>Clique no botão acima para baixar o arquivo <strong>AtendeJa.apk</strong></span>
+            </div>
+            <div class="apk-step">
+              <span class="step-badge">2</span>
+              <span>Abra o arquivo baixado e permita a instalação no seu Android</span>
+            </div>
+            <div class="apk-step">
+              <span class="step-badge">3</span>
+              <span>Pronto! Crie sua conta ou entre com o Google</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="cta-note">
+          <span class="material-icons-round">security</span>
+          Arquivo verificado e livre de ameaças. Gratuito para clientes e profissionais.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="atende-ja-launcher-icon.png" alt="AtendeJá" class="nav-logo-img">
+            <div>
+              <span class="nav-brand-name">ATENDEJÁ</span><br>
+              <span class="nav-brand-tagline">TECNOLOGIA E SERVIÇOS</span>
+            </div>
+          </div>
+          <p>Conectando clientes e profissionais de confiança. Sua plataforma completa para contratar e prestar serviços locais.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Plataforma</h4>
+          <a href="#features">Funcionalidades</a>
+          <a href="#how-it-works">Como Funciona</a>
+          <a href="#for-professionals">Para Profissionais</a>
+          <a href="#screens">Telas do App</a>
+          <a href="#tech">Tecnologia</a>
+        </div>
+        <div class="footer-links">
+          <h4>Categorias</h4>
+          <a href="#categories">Elétrica</a>
+          <a href="#categories">Encanador</a>
+          <a href="#categories">Diarista</a>
+          <a href="#categories">Pintura</a>
+          <a href="#categories">Montador</a>
+          <a href="#categories">Fretes</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suporte</h4>
+          <a href="#faq">Perguntas Frequentes</a>
+          <button type="button" class="footer-link-btn" data-modal="terms">Termos de Uso</button>
+          <button type="button" class="footer-link-btn" data-modal="privacy">Política de Privacidade</button>
+          <button type="button" class="footer-link-btn" data-modal="contact">Contato e Suporte</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AtendeJá Tecnologia e Serviços. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ MODAL INFORMATIVO ═══════════════ -->
+  <div class="info-modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle" hidden>
+    <div class="info-modal">
+      <div class="info-modal-header">
+        <h3 id="infoModalTitle">Informação</h3>
+        <button type="button" class="info-modal-close" id="infoModalClose" aria-label="Fechar janela">
+          <span class="material-icons-round">close</span>
+        </button>
+      </div>
+      <div class="info-modal-body" id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ BACK TO TOP ═══════════════ -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <span class="material-icons-round">keyboard_arrow_up</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
