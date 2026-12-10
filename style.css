@@ -1204,6 +1204,27 @@ button { font-family: inherit; }
   font-size: 0.74rem; font-weight: 800; color: #ffffff; flex-shrink: 0;
 }
 .cta-actions { display: flex; justify-content: center; }
+.apk-qr {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  text-align: left;
+}
+.apk-qr img {
+  width: 148px;
+  height: 148px;
+  padding: 8px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  background: #ffffff;
+}
+.apk-qr p { color: rgba(255, 255, 255, 0.9); font-size: 0.9rem; }
+.apk-qr strong { color: #ffffff; font-size: 1rem; }
 .cta-note {
   font-size: 0.86rem;
   color: rgba(255, 255, 255, 0.78);
@@ -1417,4 +1438,5 @@ button { font-family: inherit; }
   .step { gap: 16px; }
   .step-number { width: 48px; height: 48px; font-size: 1rem; }
   .back-to-top { display: none; }
+  .apk-qr { flex-direction: column; text-align: center; }
 }
